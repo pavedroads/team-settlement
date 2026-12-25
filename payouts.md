@@ -13,7 +13,7 @@ Pays each business what we owe it, on the next working day.
 
     You see `started`, but no `ended` and no `failed`? Then it still runs, and a line such as `The bank did not answer` says whom it waits for. Wait for its end, because a second run does not start beside it.
 
-    What the other lines mean stands in [the runbook](https://github.com/pavedroads/payouts/blob/main/docs/when-it-fails.md), beside the code.
+    What the other lines mean stands in [the runbook](https://github.com/pavedroads/app-api-payouts/blob/main/docs/when-it-fails.md), beside the code.
 
 2. **A new version since the last good night?** Go back first:
 
@@ -76,7 +76,7 @@ It stays stopped until a person types `pave app resume payouts/payout-file`. The
 4. It writes each payout into the ledger.
 5. It asks the bank what lies there now, and gives the figure to the ledger. At 06:00 the two are compared.
 
-Doors, goals and settings stand in its [app.yaml](https://github.com/pavedroads/payouts/blob/main/app.yaml).
+Doors, goals and settings stand in its [app.yaml](https://github.com/pavedroads/app-api-payouts/blob/main/app.yaml).
 
 ## Who to ask
 
