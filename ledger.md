@@ -10,6 +10,8 @@ Knows whose money is whose. Every movement of money is written down here, once a
     pave release rollback ledger --reason "calls fail"
     ```
 
+    Pave says that there is no earlier version? That is so as long as only v1.0.0 was live. Then stop what does harm: `pave app pause ledger`.
+
 2. **`api` is down?** Cafés go on selling. Payments and refunds keep their messages and send them later, so nothing is lost. You have until 02:30. Then `payout-file` asks what we owe, and without the ledger nobody is paid.
 
 3. **`daily-check` says that the books don't match?** Read its sentence: which figure, and by how much. Then use the table below.
@@ -77,4 +79,4 @@ A customer pays £10.00 in a café. Our fee is 19 pence.
 - A phone that rings at night. An alarm is an issue on GitHub, and it names whoever is on call.
 - The alarm for slow calls. It is written, and nobody has seen it ring.
 
-The app went live on 25 December 2026. At 06:00 `daily-check` began by its own clock for the first time, and the bank had exactly what our book says. [What runs today](https://pavedroads.github.io/handbook/look-up/what-runs-today/) says what else was seen.
+The app went live on 25 December 2026 with v1.0.0. Nobody can go back before the second version is out. At 06:00 `daily-check` began by its own clock for the first time, and the bank had exactly what our book says. [What runs today](https://pavedroads.github.io/handbook/look-up/what-runs-today/) says what else was seen.
