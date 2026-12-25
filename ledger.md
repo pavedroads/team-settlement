@@ -74,4 +74,7 @@ A customer pays £10.00 in a café. Our fee is 19 pence.
 
 ## Not there yet
 
-This page is from 25 December 2026. On that day the app, the alarms and the command `pave` were still being built. [What runs today](https://pavedroads.github.io/handbook/look-up/what-runs-today/) says how far they are.
+- A phone that rings at night. An alarm is an issue on GitHub, and it names whoever is on call.
+- The alarm for slow calls. It is written, and nobody has seen it ring.
+
+The app went live on 25 December 2026. At 06:00 `daily-check` began by its own clock for the first time, and the bank had exactly what our book says. [What runs today](https://pavedroads.github.io/handbook/look-up/what-runs-today/) says what else was seen.
