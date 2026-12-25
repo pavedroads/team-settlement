@@ -20,7 +20,7 @@ Knows whose money is whose. Every movement of money is written down here, once a
     pave app logs ledger --component daily-check --since 1d
     ```
 
-4. **None of these?** Open [the runbook](https://github.com/pavedroads/ledger/blob/main/docs/when-it-fails.md), beside the code.
+4. **None of these?** Open [the runbook](https://github.com/pavedroads/app-api-ledger/blob/main/docs/when-it-fails.md), beside the code.
 
 | The bank has | Often it is | Look at |
 |---|---|---|
@@ -68,7 +68,7 @@ A customer pays £10.00 in a café. Our fee is 19 pence.
 
 - The program can add an entry, and nothing else. It can't change or delete one.
 - An entry has the name of what it is about, such as `payment:pay_...`. The same entry sent twice is there once.
-- Doors, goals and settings stand in its [app.yaml](https://github.com/pavedroads/ledger/blob/main/app.yaml).
+- Doors, goals and settings stand in its [app.yaml](https://github.com/pavedroads/app-api-ledger/blob/main/app.yaml).
 
 ## Who to ask
 
