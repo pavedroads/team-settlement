@@ -2,7 +2,7 @@
 
 **A wrong payout could leave tonight?** [Stop the file](payouts.md#stop-the-next-file) first, then write to us. Whoever is on call may do that alone.
 
-**Anything else?** [Open an issue](https://github.com/pavedroads/team-settlement/issues/new/choose). We read new ones every working morning, as soon as we have looked at the books of the night.
+**Anything else?** [Open an issue](https://github.com/pavedroads/team-settlement/issues/new/choose). It becomes a card on [our board](https://github.com/orgs/pavedroads/projects/11) within the hour. We read new ones every working morning, as soon as we have looked at the books of the night.
 
 Say which day, and which business: the number that begins with `biz_` is enough. Write no name and no amount. Everybody can read the issue.
 
@@ -25,8 +25,4 @@ Tell us what you want to know. Often payments, refunds or payouts knows it alrea
 
 ## You don't work here?
 
-Ask in the same place. A person answers within two weeks. A flaw goes [the private way](https://github.com/pavedroads/.github/blob/main/SECURITY.md).
-
-## Not there yet
-
-Your issue does not become a card on [our board](https://github.com/orgs/pavedroads/projects/11) by itself. Until it does, everything stands in the issue.
+Ask in the same place. We put your card onto the board by hand, and a person answers within two weeks. A flaw goes [the private way](https://github.com/pavedroads/.github/blob/main/SECURITY.md).

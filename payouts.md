@@ -82,7 +82,8 @@ Doors, goals and settings stand in its [app.yaml](https://github.com/pavedroads/
 
 ## Not there yet
 
-- The app itself, the alarms, and the command `pave`. This page is from 25 December 2026, when they were still being built. [What runs today](https://pavedroads.github.io/handbook/look-up/what-runs-today/) says how far they are.
-- A way to wake our approvers. The alarm calls whoever is on call. We read its issue in the morning.
-- The page `desk`. It stays closed until our sign-in stands in front of it.
+- The alarm at 03:15. It is written, and it has not rung for a real file yet.
+- A phone that rings at night, and a way to wake our approvers. An alarm is an issue on GitHub that names whoever is on call. We read it in the morning.
 - Bank holidays. The clock knows Monday to Friday and nothing else, so a file leaves on 28 December 2026 too.
+
+The app went live on 25 December 2026. Its first file left on that day, and one of us started it by hand. The clock starts one for the first time on 28 December, at 02:30. [What runs today](https://pavedroads.github.io/handbook/look-up/what-runs-today/) says what else was seen.
