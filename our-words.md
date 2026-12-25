@@ -14,4 +14,4 @@
 | **daily check** | the job that looks at 06:00 whether the books match |
 | **put right** | write a second entry that takes back a wrong one. We never "correct" an entry |
 
-Charge, token and refund window are [words of Checkout](https://github.com/pavedroads/team-checkout/blob/main/our-words.md). Words that all teams share stand in [the handbook](https://pavedroads.dev/look-up/words/).
+Charge, token and refund window are [words of Checkout](https://github.com/pavedroads/team-checkout/blob/main/our-words.md). Words that all teams share stand in [the handbook](https://pavedroads.github.io/handbook/look-up/words/).

@@ -82,7 +82,7 @@ Doors, goals and settings stand in its [app.yaml](https://github.com/pavedroads/
 
 ## Not there yet
 
-- The app itself, the alarms, and the command `pave`. This page is from 25 December 2026, when they were still being built. [What runs today](https://pavedroads.dev/look-up/what-runs-today/) says how far they are.
+- The app itself, the alarms, and the command `pave`. This page is from 25 December 2026, when they were still being built. [What runs today](https://pavedroads.github.io/handbook/look-up/what-runs-today/) says how far they are.
 - A way to wake our approvers. The alarm calls whoever is on call. We read its issue in the morning.
 - The page `desk`. It stays closed until our sign-in stands in front of it.
 - Bank holidays. The clock knows Monday to Friday and nothing else, so a file leaves on 28 December 2026 too.

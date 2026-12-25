@@ -42,4 +42,4 @@ Checkout is our buddy team, and we are theirs. It may read our changes, and it s
 
 ## Not there yet
 
-Our apps, the alarm at 03:15, and the command `pave`. This page is from 25 December 2026, when they were still being built. [What runs today](https://pavedroads.dev/look-up/what-runs-today/)
+Our apps, the alarm at 03:15, and the command `pave`. This page is from 25 December 2026, when they were still being built. [What runs today](https://pavedroads.github.io/handbook/look-up/what-runs-today/)

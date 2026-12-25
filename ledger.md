@@ -74,4 +74,4 @@ A customer pays £10.00 in a café. Our fee is 19 pence.
 
 ## Not there yet
 
-This page is from 25 December 2026. On that day the app, the alarms and the command `pave` were still being built. [What runs today](https://pavedroads.dev/look-up/what-runs-today/) says how far they are.
+This page is from 25 December 2026. On that day the app, the alarms and the command `pave` were still being built. [What runs today](https://pavedroads.github.io/handbook/look-up/what-runs-today/) says how far they are.
