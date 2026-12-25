@@ -21,7 +21,7 @@ Pays each business what we owe it, on the next working day.
     pave release rollback payouts --reason "The run of 02:30 failed"
     ```
 
-    Pave says that there is no earlier version? That is so as long as only v1.0.0 was live. Then stop what does harm: `pave app pause payouts`.
+    Pave says that there is no earlier version? That is so as long as only v1.0.0 was live. Then go on with the next step.
 
 3. **The ledger does not answer?** Mend that first: [ledger](ledger.md). Without it nobody knows what we owe.
 
