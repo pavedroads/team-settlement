@@ -70,11 +70,14 @@ It stays stopped until a person types `pave app resume payouts/payout-file`. The
 
 ## How a night goes
 
-1. `payout-file` asks the ledger what we owe each business.
-2. It makes one payout for each business that is owed £1 or more.
-3. It keeps the file for five years, and sends it to the bank.
-4. It writes each payout into the ledger.
-5. It asks the bank what lies there now, and gives the figure to the ledger. At 06:00 the two are compared.
+The numbers are those of [the drawing on our front page](README.md).
+
+1. `payout-file` asks the ledger what we owe each business, and makes one payout for each that is owed £1 or more.
+2. It keeps the file for five years, and sends it to the bank.
+3. It writes each payout into the ledger.
+4. It asks the bank how much is there now.
+5. It gives this figure to the ledger.
+6. At 06:00 `daily-check` compares the two.
 
 Doors, goals and settings stand in its [app.yaml](https://github.com/pavedroads/product-api-payouts/blob/main/app.yaml).
 

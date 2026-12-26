@@ -4,6 +4,10 @@ We know whose money is whose, to the penny. On the next working day we pay it ou
 
 The people, the companies and the incidents on these pages are invented.
 
+![All day payments and refunds are added to the books of the ledger. From Monday to Friday at 02:30 the job payout-file asks what is owed, sends one file to the bank, and brings the figure of the bank to the ledger. At 06:00 the job daily-check says whether books and bank agree.](docs/drawings/our-night.png)
+
+*Its source is [our-night.drawio](docs/drawings/our-night.drawio), and [this is how to change it](https://pavedroads.github.io/company-handbook/do/change-a-drawing/).*
+
 | You are here because | Go to |
 |---|---|
 | a payout is late or looks wrong | [payouts](payouts.md) |
