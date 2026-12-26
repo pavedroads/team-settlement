@@ -8,6 +8,8 @@
 | 03:15 | no good end yet? Then somebody is called |
 | 06:00 | the daily check compares our books with the bank |
 
+[The drawing on our front page](README.md) says the same as this table. Whoever moves a time changes both, and the line `schedule` in the app.
+
 ## Our morning
 
 Before we open the mail or the board, we ask three questions:
