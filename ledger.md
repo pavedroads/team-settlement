@@ -72,11 +72,11 @@ A customer pays £10.00 in a café. Our fee is 19 pence.
 
 ## Who to ask
 
-[Ask us](ask-us.md). At night, whoever is on call for all apps: [the rota](https://github.com/pavedroads/org/blob/main/rota.yaml).
+[Ask us](ask-us.md). At night, whoever is on call for all apps: [the rota](https://github.com/pavedroads/company-org/blob/main/rota.yaml).
 
 ## Not there yet
 
 - A phone that rings at night. An alarm is an issue on GitHub, and it names whoever is on call.
 - The alarm for slow calls. It is written, and nobody has seen it ring.
 
-The app went live on 25 December 2026 with v1.0.0. Nobody can go back before the second version is out. At 06:00 `daily-check` began by its own clock for the first time, and the bank had exactly what our book says. [What runs today](https://pavedroads.github.io/handbook/look-up/what-runs-today/) says what else was seen.
+The app went live on 25 December 2026 with v1.0.0. Nobody can go back before the second version is out. At 06:00 `daily-check` began by its own clock for the first time, and the bank had exactly what our book says. [What runs today](https://pavedroads.github.io/company-handbook/look-up/what-runs-today/) says what else was seen.
